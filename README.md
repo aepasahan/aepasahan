@@ -7,9 +7,9 @@ Ahmet Erkan Paşahan
 
 <!-- ═══════════════ INTRO ═══════════════ -->
 <p align="center">
-<b>Hi 👋, I'm Ahmet Erkan — a full-stack engineer &amp; product designer based in Istanbul.</b><br />
-For 8+ years I've been creating scalable digital systems, captivating experiences and modern web applications,
-working at the intersection of elegant UI design and robust software engineering.
+<b>Hi 👋, I'm Ahmet Erkan — a product engineer, researcher and author based in Istanbul, and the founder of Creetivelab.</b><br />
+I've been building software since 2016, working across AI agents, software architecture,
+product design and the sociology of technology.
 </p>
 
 <br />
@@ -18,14 +18,16 @@ working at the intersection of elegant UI design and robust software engineering
 ## 💼 Currently
 
 <p align="center">
-<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-aepasahan-dev-dark.svg" /><img src="./assets/cards/exp-aepasahan-dev-light.svg" width="276" alt="aepasahan.dev — Solopreneur & Founder (2023 – Present)" /></picture></a>
-<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-basevare-dark.svg" /><img src="./assets/cards/exp-basevare-light.svg" width="276" alt="Basevare — Software Team Lead (2019 – Present)" /></picture></a>
-<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-creetivelab-dark.svg" /><img src="./assets/cards/exp-creetivelab-light.svg" width="276" alt="Creetivelab — Full Stack Developer (2019 – Present)" /></picture></a>
+<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-creetivelab-dark.svg" /><img src="./assets/cards/exp-creetivelab-light.svg" width="276" alt="Creetivelab — Founder (2019 – Present)" /></picture></a>
+<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-project-prometheus-dark.svg" /><img src="./assets/cards/exp-project-prometheus-light.svg" width="276" alt="Project Prometheus — Co-Founder (2026 – Present)" /></picture></a>
+<br />
+<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-touravendo-dark.svg" /><img src="./assets/cards/exp-touravendo-light.svg" width="276" alt="Touravendo — Co-Founder (2025 – Present)" /></picture></a>
+<a href="https://aepasahan.com/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/cards/exp-basevare-dark.svg" /><img src="./assets/cards/exp-basevare-light.svg" width="276" alt="Basevare — Founder (2019 – Present)" /></picture></a>
 </p>
 
 <p align="center">
 <b>Previously</b><br />
-UI/UX Designer at Webgen Design <i>(2018 – 2021)</i> · Front End Developer at Webgen Design <i>(2016 – 2018)</i><br />
+Full Stack Developer at Webgen Design <i>(2018 – 2021)</i> · UI/UX Designer at Webgen Design <i>(2016 – 2018)</i><br />
 Front End Developer at Pixeg <i>(2016)</i>
 </p>
 
